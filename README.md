@@ -6,7 +6,7 @@ Project Overview
 The goal of this solution is to address gaps in role assignments, access restrictions, and workflow clarity within project management. It illustrates how a ServiceNow setup can improve accountability, simplify task delegation, and enhance progress monitoring for roles like Project Manager and Team Member.
 Features
 
-User setup and management (Project Manager, Team Member)
+User setup and management (Project Manager , Team Member)
 
 Group creation for team collaboration
 
